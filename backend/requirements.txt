@@ -1,0 +1,8 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic>=2.12
+scikit-learn
+networkx==3.2.1
+numpy==1.26.4
+librosa
+resampy

@@ -1,0 +1,70 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Large Files (>30MB)
+data/echoprint.db
+data/fingerprints.db
+data/fma_small/
+data/recommendation_model.pkl
+data/track_similarity_graph.gpickle
+
+# Large CSV files (>100MB)
+data/fma_metadata/fma_metadata/features.csv
+data/fma_metadata/fma_metadata/tracks.csv
+data/fma_metadata/fma_metadata/raw_tracks.csv
+
+# Audio files
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
