@@ -5,8 +5,8 @@ import os
 from audio_fingerprinting import AudioFingerprinter
 
 # Paths
-AUDIO_DIR = "/Users/kshitijnavale/Desktop/music system/data/fma_small/fma_small"
-METADATA_DB = "/Users/kshitijnavale/Desktop/music system/data/echoprint.db"
+AUDIO_DIR = "data/fma_small/fma_small"
+METADATA_DB = "data/echoprint.db"
 
 print("=== Audio Processing Debug ===\n")
 

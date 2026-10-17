@@ -6,9 +6,9 @@ from audio_fingerprinting import AudioFingerprinter
 from tqdm import tqdm
 
 # Paths
-AUDIO_DIR = "/Users/kshitijnavale/Desktop/music system/data/fma_small/fma_small"
-METADATA_DB = "/Users/kshitijnavale/Desktop/music system/data/echoprint.db"
-FINGERPRINT_DB = "/Users/kshitijnavale/Desktop/music system/data/fingerprints.db"
+AUDIO_DIR = "data/fma_small/fma_small"
+METADATA_DB = "data/echoprint.db"
+FINGERPRINT_DB = "data/fingerprints.db"
 
 print("Fast Fingerprint Builder")
 print("=" * 40)

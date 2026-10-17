@@ -8,9 +8,9 @@ import os
 from audio_fingerprinting import AudioFingerprinter, FingerprintDatabase, identify_song
 
 # Configuration
-AUDIO_DIR = "/Users/kshitijnavale/Desktop/music system/data/fma_small/fma_small"
-DB_PATH = "/Users/kshitijnavale/Desktop/music system/data/echoprint.db"
-FINGERPRINT_DB_PATH = "/Users/kshitijnavale/Desktop/music system/data/fingerprints.db"
+AUDIO_DIR = "data/fma_small/fma_small"
+DB_PATH = "data/echoprint.db"
+FINGERPRINT_DB_PATH = "data/fingerprints.db"
 
 
 def test_with_known_songs(num_tests: int = 5):
@@ -128,7 +128,7 @@ if __name__ == "__main__":
     
     # Test with your query
     print("\n\nTEST 2: Analyzing your query song...\n")
-    query_file = "/Users/kshitijnavale/Desktop/music system/CKay - Capture My Soul (Acoustic Performance Video).mp3"
+    query_file = "CKay - Capture My Soul (Acoustic Performance Video).mp3"
     
     if os.path.exists(query_file):
         check_query_song(query_file)

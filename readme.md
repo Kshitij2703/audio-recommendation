@@ -20,8 +20,8 @@ A powerful music recommendation system using neural audio fingerprinting and gra
 
 1. **Clone and setup**
 ```bash
-git clone <repository-url>
-cd echoprint-app
+git clone https://github.com/Kshitij2703/audio-recommendation.git
+cd audio-recommendation
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 ```
@@ -96,7 +96,7 @@ The system uses audio fingerprinting similar to Shazam:
 ## File Structure
 
 ```
-echoprint-app/
+audio-recommendation/
 ├── backend/           # FastAPI server
 ├── frontend/          # Streamlit UI
 ├── data/             # Databases and models (gitignored)

@@ -3,9 +3,9 @@ import os
 import time
 
 # Your paths
-AUDIO_DIR = "/Users/kshitijnavale/Desktop/music system/data/fma_small/fma_small"
-METADATA_DB = "/Users/kshitijnavale/Desktop/music system/data/echoprint.db"
-FINGERPRINT_DB = "/Users/kshitijnavale/Desktop/music system/data/fingerprints.db"
+AUDIO_DIR = "data/fma_small/fma_small"
+METADATA_DB = "data/echoprint.db"
+FINGERPRINT_DB = "data/fingerprints.db"
 
 if __name__ == "__main__":
     # Remove old database
